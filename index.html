@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d13">
+  <meta name="description" content="Cenngin’s personal notebook on networks and distributed computing.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+  <title>Cenngin · Network notebook</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap nav-row">
+      <a class="brand" href="#main" aria-label="Cenngin, home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Cenngin
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#protocols">Protocols</a><a href="#notebook">Notes</a><a href="#about">About</a>
+      </nav>
+      <a class="profile" href="https://github.com/Cenngin">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="byline">Cenngin’s study journal</p>
+          <h1 id="intro-title">Network<br><em>notebook.</em></h1>
+          <p class="lead">I study networks and distributed systems. I like tracing an idea from a line of code to a packet I can observe.</p>
+          <div class="hero-links">
+            <a class="primary" href="#protocols">Explore protocols <span aria-hidden="true">↘</span></a>
+            <a class="secondary" href="#notebook">Read my notes <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="./optical-fibre.webp" width="1536" height="1024" fetchpriority="high"
+               alt="Fine cyan optical fibres curve into an open loop, with a fan of illuminated ends.">
+          <figcaption><span aria-hidden="true"></span>Optical fibre <b>/</b> Physical layer</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="protocols" class="wrap protocol-section" aria-labelledby="protocol-title">
+      <div class="section-intro">
+        <p class="eyebrow">Protocol explorer</p>
+        <h2 id="protocol-title">Inside a <br>web visit.</h2>
+        <p>Follow the messages in a typical HTTPS visit over TCP. Choose a protocol to see who talks to whom.</p>
+      </div>
+      <div class="explorer">
+        <div class="tabs" role="tablist" aria-label="Web protocols" hidden>
+          <button type="button" id="tab-dns" role="tab" aria-controls="dns">DNS</button>
+          <button type="button" id="tab-tcp" role="tab" aria-controls="tcp">TCP</button>
+          <button type="button" id="tab-tls" role="tab" aria-controls="tls">TLS</button>
+        </div>
+        <section class="panel" id="dns">
+          <h3>Finding an address</h3>
+          <p>The client asks a DNS resolver which IP addresses belong to a hostname.</p>
+          <div class="endpoints"><span>Client</span><span>Resolver</span></div>
+          <ol class="messages" aria-label="DNS message exchange">
+            <li><span>A or AAAA query</span><b aria-label="to resolver">→</b></li>
+            <li class="reverse"><span>Address records</span><b aria-label="to client">←</b></li>
+          </ol>
+        </section>
+        <section class="panel" id="tcp">
+          <h3>Opening a connection</h3>
+          <p>Before the web request, the client and server agree on the starting sequence numbers for their TCP connection.</p>
+          <div class="endpoints"><span>Client</span><span>Server</span></div>
+          <ol class="messages" aria-label="TCP handshake">
+            <li><span>SYN</span><b aria-label="to server">→</b></li>
+            <li class="reverse"><span>SYN-ACK</span><b aria-label="to client">←</b></li>
+            <li><span>ACK</span><b aria-label="to server">→</b></li>
+          </ol>
+        </section>
+        <section class="panel" id="tls">
+          <h3>Protecting the conversation</h3>
+          <p>In this simplified TLS 1.3 handshake, the browser checks the server’s certificate and both sides establish keys for HTTPS.</p>
+          <div class="endpoints"><span>Browser</span><span>Server</span></div>
+          <ol class="messages" aria-label="Simplified TLS handshake">
+            <li><span>ClientHello</span><b aria-label="to server">→</b></li>
+            <li class="reverse"><span>Server handshake</span><b aria-label="to browser">←</b></li>
+            <li><span>Client Finished</span><b aria-label="to server">→</b></li>
+          </ol>
+        </section>
+      </div>
+    </section>
+
+    <section id="notebook" class="notes" aria-labelledby="notes-title">
+      <div class="wrap">
+        <h2 id="notes-title">From my notebook<span>.</span></h2>
+        <article><p class="eyebrow">Networks</p><div>
+          <h3>Reading a packet</h3>
+          <p>I start with the endpoints. Then I look at the protocol field and ask what this packet can tell me about the conversation.</p>
+        </div></article>
+        <article><p class="eyebrow">Experiments</p><div>
+          <h3>The value of a fair comparison</h3>
+          <p>I keep the input fixed and write down where the clock starts and stops. That makes two results much easier to compare.</p>
+        </div></article>
+      </div>
+    </section>
+    <section id="about" class="wrap about" aria-labelledby="about-title">
+      <h2 id="about-title">About me<span>.</span></h2>
+      <p>I’m Cenngin, a CSI205TC student. I keep this notebook as I work through computer networking and distributed computing.</p>
+    </section>
+  </main>
+  <footer class="wrap"><span>Cenngin / Network notebook</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
