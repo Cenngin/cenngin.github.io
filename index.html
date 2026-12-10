@@ -1,110 +1,289 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d13">
-  <meta name="description" content="Cenngin’s personal notebook on networks and distributed computing.">
-  <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./main.js" defer></script>
-  <title>Cenngin · Network notebook</title>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="wrap nav-row">
-      <a class="brand" href="#main" aria-label="Cenngin, home">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Cenngin
-      </a>
-      <nav aria-label="Main navigation">
-        <a href="#protocols">Protocols</a><a href="#notebook">Notes</a><a href="#about">About</a>
-      </nav>
-      <a class="profile" href="https://github.com/Cenngin">GitHub <span aria-hidden="true">↗</span></a>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#060b13"><meta name="description" content="Enter Cenngin's Universe, the personal exhibition of Hongbin Chen. Explore research questions, interactive experiments, projects and life beyond the screen.">
+<title>Cenngin's Universe — The Curious Mind</title>
+<link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+<link rel="preload" as="image" href="./assets/universe/nebula.webp">
+<link rel="stylesheet" href="./css/base.css">
+<link rel="stylesheet" href="./css/gallery.css"><link rel="stylesheet" href="./css/lab.css">
+<script defer src="./js/universe.js"></script><script defer src="./js/navigation.js"></script>
+<script defer src="./js/gallery.js"></script><script defer src="./js/lab-network.js"></script>
+<script defer src="./js/lab-knn.js"></script>
+</head><body><a class="skip-link" href="#about">Skip to the exhibition</a>
+<header class="masthead"><div class="mast-inner">
+<a class="wordmark" href="#home" aria-label="Cenngin's Universe, home"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="11" stroke="currentColor" stroke-width="1.2"/><ellipse cx="20" cy="20" rx="19" ry="6.2" transform="rotate(-38 20 20)" stroke="currentColor" stroke-width="1.2"/><path d="m20 13 1.6 5.4L27 20l-5.4 1.6L20 27l-1.6-5.4L13 20l5.4-1.6Z" fill="currentColor"/></svg><span>CENNGIN<span class="brand-dot">.</span></span></a>
+<nav id="site-navigation" aria-label="Exhibition"><a href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#work">Work</a><a href="#lab">Lab</a><a href="#life">Life</a><a href="#notes">Notes</a><a href="#connect">Connect</a></nav>
+<div class="mast-actions"><a class="github-link" href="https://github.com/Cenngin" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18c-4.2 1.4-4.2-2-6-2m12 5v-3.9c0-1 .1-1.5-.5-2.1 3-.3 6.1-1.5 6.1-6.5 0-1.4-.5-2.5-1.3-3.4.1-.5.5-1.8-.1-3.2 0 0-1.1-.3-3.5 1.2a12.3 12.3 0 0 0-6.4 0C6.8 1.6 5.7 2 5.7 2c-.6 1.4-.2 2.7-.1 3.2-.8.9-1.3 2-1.3 3.4 0 5 3 6.1 6 6.5-.5.4-.9 1.1-.9 2.1V21"/></svg><span>GitHub</span></a><button type="button" class="menu-toggle" aria-controls="site-navigation" aria-expanded="false" aria-label="Open navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button></div>
+</div></header>
+<main>
+<section id="home" class="universe" aria-labelledby="universe-title">
+<div class="sky-field" aria-hidden="true"></div>
+<div class="celestial" aria-hidden="true">
+<svg class="atlas-lines" viewBox="0 0 1200 820" preserveAspectRatio="none" fill="none">
+<defs><linearGradient id="trace" x2=".95" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#c6a8fd"/><stop offset=".43" stop-color="#b9e4ef"/><stop offset=".83" stop-color="#60b6c4"/><stop offset="1" stop-color="#a19bc5"/></linearGradient></defs>
+<g class="rings" stroke="url(#trace)">
+<ellipse cx="598" cy="429" rx="539" ry="226" transform="rotate(-15 598 429)" />
+<ellipse cx="598" cy="429" rx="545" ry="231" transform="rotate(-15 598 429)" stroke-dasharray="1 7" opacity=".42"/>
+<ellipse cx="625" cy="417" rx="474" ry="239" transform="rotate(22 625 417)" opacity=".63"/>
+<ellipse cx="608" cy="417" rx="609" ry="176" transform="rotate(-27 608 417)" opacity=".49"/>
+<ellipse cx="612" cy="413" rx="370" ry="237" transform="rotate(-28 612 413)" stroke-dasharray="2 8" opacity=".63"/>
+</g><g class="sector-paths"><path data-orbit="about" d="M -20 534 C 116 378 138 310 235 250 S 592 68 858 99"/>
+<path data-orbit="research" d="M 425 190 Q 680 59 840 153 T 1135 362"/>
+<path data-orbit="work" d="M 764 135 C 977 129 1096 216 1070 367 S 927 578 821 646"/>
+<path data-orbit="lab" d="M 1179 290 C 1180 419 1092 492 986 553 S 771 671 557 697"/>
+<path data-orbit="life" d="M 1084 525 C 874 699 569 756 377 661 S 238 545 214 490"/>
+<path data-orbit="notes" d="M 494 188 C 294 217 155 316 128 407 S 157 552 267 591"/></g>
+<g class="map-ticks" stroke="#c9e4f4"><path d="M288 190h6 M291 187v6"/><path d="M555 143h8 M559 139v8"/><path d="M885 264h8 M889 260v8"/><path d="M253 546h10 M258 541v10"/><path d="M973 658h6 M976 655v6"/><path d="M371 705h8 M375 701v8"/><path d="M1089 417h8 M1093 413v8"/><path d="M83 538h6 M86 535v6"/></g>
+</svg>
+<svg class="gas-giant" viewBox="0 0 400 240" fill="none">
+<g transform="rotate(-22 200 120)" stroke="#7f9faa">
+<ellipse cx="200" cy="120" rx="162" ry="23" stroke-width="3.5" opacity=".48"/><ellipse cx="200" cy="120" rx="145" ry="18" opacity=".50"/>
+<ellipse cx="200" cy="120" rx="173" ry="26" opacity=".47"/></g>
+<image href="./assets/universe/glaucus.webp" x="75" y="-5" width="250" height="250"/>
+<g transform="rotate(-22 200 120)" stroke="#a4cbd1">
+<path d="M38 120a162 23 0 0 0 324 0" opacity=".52" stroke-width="3"/>
+<path d="M27 120a173 26 0 0 0 346 0" opacity=".66" stroke-width=".9"/>
+<path d="M55 120a145 18 0 0 0 290 0" opacity=".40" stroke-width="1.5"/></g>
+</svg>
+<img class="moon vesper" src="./assets/universe/vesper.webp" width="250" height="250" alt="">
+<img class="moon cinder" src="./assets/universe/cinder.webp" width="200" height="200" alt="">
+<canvas id="drift-field"></canvas>
+</div>
+<div class="hero-copy">
+<p class="hero-kicker"><span></span>Welcome to my universe<span></span></p>
+<h1 id="universe-title">CENNGIN<span>.</span></h1>
+<p class="identity">The Curious Mind</p>
+<p class="hero-intro">Exploring technology. Creating experiences. Enjoying life.</p>
+<a class="enter-button" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8.5"/><path d="m15.7 8.3-2.1 5.3-5.3 2.1 2.1-5.3z" fill="currentColor" stroke-width=".6"/></svg>Enter my universe</a>
+</div>
+<div class="star-index" role="group" aria-label="Explore the six constellations">
+<a href="#about" class="star-node node-about" data-sector="about" aria-describedby="hint-about"><i class="star-core" aria-hidden="true"></i><span class="node-name">About</span><span class="star-hint" role="tooltip" id="hint-about">Beyond the code</span></a>
+<a href="#research" class="star-node node-research" data-sector="research" aria-describedby="hint-research"><i class="star-core" aria-hidden="true"></i><span class="node-name">Research</span><span class="star-hint" role="tooltip" id="hint-research">Questions worth exploring</span></a>
+<a href="#work" class="star-node node-work" data-sector="work" aria-describedby="hint-work"><i class="star-core" aria-hidden="true"></i><span class="node-name">Work</span><span class="star-hint" role="tooltip" id="hint-work">Explore the projects</span></a>
+<a href="#lab" class="star-node node-lab" data-sector="lab" aria-describedby="hint-lab"><i class="star-core" aria-hidden="true"></i><span class="node-name">Lab</span><span class="star-hint" role="tooltip" id="hint-lab">Two hands-on experiments</span></a>
+<a href="#life" class="star-node node-life" data-sector="life" aria-describedby="hint-life"><i class="star-core" aria-hidden="true"></i><span class="node-name">Life</span><span class="star-hint" role="tooltip" id="hint-life">Life beyond the screen</span></a>
+<a href="#notes" class="star-node node-notes" data-sector="notes" aria-describedby="hint-notes"><i class="star-core" aria-hidden="true"></i><span class="node-name">Notes</span><span class="star-hint" role="tooltip" id="hint-notes">My learning log</span></a>
+</div>
+<div class="hero-footer"><div class="hero-index"><span>01</span><i></i>08 <b>The Universe</b></div>
+<a class="scroll-cue" href="#about"><span class="mouse-symbol" aria-hidden="true"></span>Scroll to explore</a>
+<button id="motion-toggle" aria-pressed="true" type="button"><svg aria-hidden="true" viewBox="0 0 18 16"><path d="M1 9h2l2-5 3 9 3-11 2 7h4"/></svg><span>Motion on</span></button>
+</div></section>
+<section id="about" class="chapter exhibit about-exhibit" aria-labelledby="about-title">
+  <div class="wrap gallery-wrap about-grid">
+    <div class="about-intro">
+      <p class="exhibit-index"><span>02</span> About</p>
+      <h2 class="exhibit-heading" id="about-title">Beyond the <em>code.</em></h2>
+      <p class="gallery-lede">Hi, I’m Hongbin Chen. You can call me Cenngin.</p>
+      <p>I’m an undergraduate studying Data Science and Big Data Technology at Xi’an Jiaotong-Liverpool University. I’m drawn to questions that sit between a model and the world it tries to describe.</p>
+      <p>This is where I collect what I’m learning, the projects I’m exploring, and a few things I enjoy when I close my laptop.</p>
     </div>
-  </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="intro-title">
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <p class="byline">Cenngin’s study journal</p>
-          <h1 id="intro-title">Network<br><em>notebook.</em></h1>
-          <p class="lead">I study networks and distributed systems. I like tracing an idea from a line of code to a packet I can observe.</p>
-          <div class="hero-links">
-            <a class="primary" href="#protocols">Explore protocols <span aria-hidden="true">↘</span></a>
-            <a class="secondary" href="#notebook">Read my notes <span aria-hidden="true">↓</span></a>
+    <figure class="instrument-print">
+      <img src="./assets/visuals/armillary.svg" alt="An original armillary study with a small globe suspended inside tilted metal rings." width="640" height="460" loading="lazy">
+      <figcaption><span>Armillary study</span><span>Orbital geometry</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section id="research" class="chapter exhibit" aria-labelledby="research-title">
+  <div class="wrap gallery-wrap">
+    <p class="exhibit-index"><span>03</span> Research</p>
+    <div class="exhibit-heading-row">
+      <h2 class="exhibit-heading" id="research-title">Questions worth<br><em>exploring.</em></h2>
+      <p>Two research interests keep drawing me back to the same question. What can we reasonably infer from the evidence in front of us?</p>
+    </div>
+    <div class="research-pair">
+      <article class="research-piece" id="agents">
+        <img src="./assets/visuals/evidence.svg" width="560" height="228" alt="A conceptual network of connected pieces of evidence." loading="lazy">
+        <p class="exhibit-meta">Reasoning &amp; evidence</p>
+        <h3>Reliable LLM Agents</h3>
+        <p>How can an AI agent reason reliably when its sources disagree or part of the picture is missing?</p>
+        <details class="project-details">
+          <summary><span class="fold-closed">Explore the question</span><span class="fold-open">Close research note</span><span class="fold-sign" aria-hidden="true"></span></summary>
+          <div class="detail-copy"><h4>Current exploration</h4><p>I’m interested in how an agent weighs evidence from different sources. When two accounts conflict, what would give us a reason to trust one conclusion over another?</p><p>That question connects my data science studies with reasoning, evidence fusion and AI reliability.</p></div>
+        </details>
+      </article>
+      <article class="research-piece" id="segmentation">
+        <img src="./assets/visuals/contours.svg" width="560" height="228" alt="Abstract nested contours illustrating the idea of image regions." loading="lazy">
+        <p class="exhibit-meta">Vision &amp; interpretation</p>
+        <h3>Medical Image Segmentation</h3>
+        <p>What helps a model find the boundary of a structure when neighbouring regions look alike?</p>
+        <details class="project-details">
+          <summary><span class="fold-closed">Explore the question</span><span class="fold-open">Close research note</span><span class="fold-sign" aria-hidden="true"></span></summary>
+          <div class="detail-copy"><h4>Current exploration</h4><p>Segmentation assigns a label to each part of an image. I’m interested in how a model learns where a region begins and ends, especially where the visual clues are subtle.</p><p>It gives me a way to connect machine learning with how we interpret a picture. The contour drawing is a geometric illustration.</p></div>
+        </details>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="work" class="chapter exhibit work-exhibit" aria-labelledby="work-title">
+  <div class="wrap gallery-wrap">
+    <p class="exhibit-index"><span>04</span> Selected work</p>
+    <h2 class="exhibit-heading" id="work-title">From ideas to <em>reality.</em></h2>
+    <article class="factor-piece" id="factorlab">
+      <div class="factor-copy"><p class="exhibit-meta">Team project · Financial education</p>
+        <h3>FactorLab</h3>
+        <p>An interactive introduction to factor investing for students and first-time learners.</p>
+        <details class="project-details">
+          <summary><span class="fold-closed">Project details</span><span class="fold-open">Close project details</span><span class="fold-sign" aria-hidden="true"></span></summary>
+          <div class="detail-copy"><h4>Project focus</h4><p>The team’s aim is to make an unfamiliar financial concept easier to explore. A factor groups investments by a shared characteristic, such as their relative price.</p><h4>Design question</h4><p>What could a learner change or compare on screen to make the concept click? Product design, interactive learning and user experience are central to the idea.</p></div>
+        </details>
+      </div>
+      <figure class="factor-art"><img src="./assets/visuals/factor-field.svg" width="620" height="360" loading="lazy" alt="A mint-coloured wireframe surface, drawn as a series of cross-sections."><figcaption>Illustrative factor landscape</figcaption></figure>
+    </article>
+    <article class="network-piece" id="networks">
+      <img src="./assets/visuals/routes.svg" width="420" height="220" loading="lazy" alt="Three circuit-like paths crossing a routing diagram.">
+      <div class="network-copy"><p class="exhibit-meta">Computing · Learning project</p><h3>Network Communication Experiments</h3><p>I’m exploring how sockets connect programs and how TCP and UDP handle delivery.</p>
+        <details class="project-details">
+          <summary><span class="fold-closed">Project details</span><span class="fold-open">Close project details</span><span class="fold-sign" aria-hidden="true"></span></summary>
+          <div class="detail-copy"><h4>Learning focus</h4><p>A sender and receiver have to agree on how to exchange data. Socket programming gives me a concrete way to study that interface and the protocols beneath it.</p><p>You can compare delivery and loss with a conceptual simulation in the lab.</p><a class="field-link" href="#lab">Visit the interactive lab</a></div>
+        </details>
+      </div>
+    </article>
+    <div class="related-research"><span class="exhibit-meta">Research explorations</span><a class="field-link" href="#agents">Reliable LLM Agents</a><a class="field-link" href="#segmentation">Medical Image Segmentation</a></div>
+    <div id="skills" class="knowledge-exhibit" aria-labelledby="skills-title">
+      <div class="exhibit-heading-row knowledge-heading"><h3 class="exhibit-subheading" id="skills-title">Knowledge <em>constellation.</em></h3><p>Select a topic to trace its connection to a project or learning note.</p></div>
+      <div class="knowledge-layout">
+        <div class="knowledge-map" aria-label="Topics grouped by knowledge domain">
+          <svg class="knowledge-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none"><path d="M21 14L17 32l9 20 27 16M21 14l5 38"/><path d="M65 14l-7 17 21 14 -14 -31M58 31L26 52"/><path d="M53 68L41 84l34 -3 -22 -13 26 -23M53 68l5 -37"/></g></svg>
+          <div class="knowledge-domain is-current" data-domain="data">
+            <h4 style="--x:21%;--y:14%">Data science</h4>
+            <button type="button" data-topic="classification" aria-pressed="true" aria-controls="topic-detail" style="--x:17%;--y:32%">Classification</button>
+            <button type="button" data-topic="evaluation" aria-pressed="false" aria-controls="topic-detail" style="--x:26%;--y:52%">Model evaluation</button>
+          </div>
+          <div class="knowledge-domain" data-domain="ai">
+            <h4 style="--x:65%;--y:14%">Artificial intelligence</h4>
+            <button type="button" data-topic="evidence" aria-pressed="false" aria-controls="topic-detail" style="--x:58%;--y:31%">Evidence fusion</button>
+            <button type="button" data-topic="vision" aria-pressed="false" aria-controls="topic-detail" style="--x:79%;--y:45%">Computer vision</button>
+          </div>
+          <div class="knowledge-domain" data-domain="computing">
+            <h4 style="--x:53%;--y:68%">Computing</h4>
+            <button type="button" data-topic="sockets" aria-pressed="false" aria-controls="topic-detail" style="--x:41%;--y:84%">Socket programming</button>
+            <button type="button" data-topic="protocols" aria-pressed="false" aria-controls="topic-detail" style="--x:75%;--y:81%">Network protocols</button>
           </div>
         </div>
-        <figure class="hero-art">
-          <img src="./optical-fibre.webp" width="1536" height="1024" fetchpriority="high"
-               alt="Fine cyan optical fibres curve into an open loop, with a fan of illuminated ends.">
-          <figcaption><span aria-hidden="true"></span>Optical fibre <b>/</b> Physical layer</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="protocols" class="wrap protocol-section" aria-labelledby="protocol-title">
-      <div class="section-intro">
-        <p class="eyebrow">Protocol explorer</p>
-        <h2 id="protocol-title">Inside a <br>web visit.</h2>
-        <p>Follow the messages in a typical HTTPS visit over TCP. Choose a protocol to see who talks to whom.</p>
-      </div>
-      <div class="explorer">
-        <div class="tabs" role="tablist" aria-label="Web protocols" hidden>
-          <button type="button" id="tab-dns" role="tab" aria-controls="dns">DNS</button>
-          <button type="button" id="tab-tcp" role="tab" aria-controls="tcp">TCP</button>
-          <button type="button" id="tab-tls" role="tab" aria-controls="tls">TLS</button>
+        <div class="knowledge-readout" id="topic-detail" aria-live="polite" aria-atomic="true">
+          <span class="exhibit-meta" id="topic-domain">Data science</span><h4 id="topic-title">Classification</h4>
+          <p id="topic-description">How can labelled examples help assign a category to a new observation? This question runs through my machine learning studies.</p>
+          <a id="topic-link" class="field-link" href="#note-data">Read the machine learning note</a>
         </div>
-        <section class="panel" id="dns">
-          <h3>Finding an address</h3>
-          <p>The client asks a DNS resolver which IP addresses belong to a hostname.</p>
-          <div class="endpoints"><span>Client</span><span>Resolver</span></div>
-          <ol class="messages" aria-label="DNS message exchange">
-            <li><span>A or AAAA query</span><b aria-label="to resolver">→</b></li>
-            <li class="reverse"><span>Address records</span><b aria-label="to client">←</b></li>
-          </ol>
-        </section>
-        <section class="panel" id="tcp">
-          <h3>Opening a connection</h3>
-          <p>Before the web request, the client and server agree on the starting sequence numbers for their TCP connection.</p>
-          <div class="endpoints"><span>Client</span><span>Server</span></div>
-          <ol class="messages" aria-label="TCP handshake">
-            <li><span>SYN</span><b aria-label="to server">→</b></li>
-            <li class="reverse"><span>SYN-ACK</span><b aria-label="to client">←</b></li>
-            <li><span>ACK</span><b aria-label="to server">→</b></li>
-          </ol>
-        </section>
-        <section class="panel" id="tls">
-          <h3>Protecting the conversation</h3>
-          <p>In this simplified TLS 1.3 handshake, the browser checks the server’s certificate and both sides establish keys for HTTPS.</p>
-          <div class="endpoints"><span>Browser</span><span>Server</span></div>
-          <ol class="messages" aria-label="Simplified TLS handshake">
-            <li><span>ClientHello</span><b aria-label="to server">→</b></li>
-            <li class="reverse"><span>Server handshake</span><b aria-label="to browser">←</b></li>
-            <li><span>Client Finished</span><b aria-label="to server">→</b></li>
-          </ol>
-        </section>
       </div>
-    </section>
-
-    <section id="notebook" class="notes" aria-labelledby="notes-title">
-      <div class="wrap">
-        <h2 id="notes-title">From my notebook<span>.</span></h2>
-        <article><p class="eyebrow">Networks</p><div>
-          <h3>Reading a packet</h3>
-          <p>I start with the endpoints. Then I look at the protocol field and ask what this packet can tell me about the conversation.</p>
-        </div></article>
-        <article><p class="eyebrow">Experiments</p><div>
-          <h3>The value of a fair comparison</h3>
-          <p>I keep the input fixed and write down where the clock starts and stops. That makes two results much easier to compare.</p>
-        </div></article>
+    </div>
+  </div>
+</section>
+<section id="lab" class="chapter" aria-labelledby="lab-title">
+  <div class="wrap">
+    <div class="lab-intro">
+      <div><p class="exhibit-index lab-eyebrow"><span>05</span> Lab</p><h2 id="lab-title">Ideas in <em>motion.</em></h2></div>
+      <p>Change a condition. Watch what follows. Two small experiments from my computing and data science interests.</p>
+    </div>
+    <div class="lab-desk">
+      <div class="lab-tabs" role="tablist" aria-label="Choose an experiment">
+        <button id="lab-network-tab" type="button" role="tab" aria-selected="true" aria-controls="network-playground"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="3" cy="11" r="2"/><circle cx="16" cy="4" r="2"/><circle cx="15" cy="16" r="2"/><path d="m5 10 9-5m-9 7 8 3"/></svg>Network Playground</button>
+        <button id="lab-knn-tab" type="button" role="tab" aria-selected="false" aria-controls="knn-playground" tabindex="-1"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="6" cy="5" r="2"/><circle cx="3" cy="15" r="1.5"/><path d="m13 4 3 3-3 3-3-3Zm2 9 2 2-2 2-2-2Z"/></svg>KNN Playground</button>
       </div>
-    </section>
-    <section id="about" class="wrap about" aria-labelledby="about-title">
-      <h2 id="about-title">About me<span>.</span></h2>
-      <p>I’m Cenngin, a CSI205TC student. I keep this notebook as I work through computer networking and distributed computing.</p>
-    </section>
-  </main>
-  <footer class="wrap"><span>Cenngin / Network notebook</span><a href="#main">Back to top ↑</a></footer>
-</body>
-</html>
+      <div id="network-playground" role="tabpanel" aria-labelledby="lab-network-tab" tabindex="0" class="lab-panel">
+        <header class="lab-subhead"><h3>Journey of a Packet</h3><p>Explore how TCP and UDP behave when data is lost.</p></header>
+        <div class="lab-workspace">
+          <div class="lab-display">
+            <div class="lab-chart-top"><span>Transmission path</span><span id="net-status" role="status">Ready</span></div>
+            <div class="net-path-frame">
+              <svg id="net-diagram" viewBox="0 0 500 160" role="img" aria-labelledby="net-graphic-title net-graphic-desc">
+                <title id="net-graphic-title">Data in transit from sender to receiver</title><desc id="net-graphic-desc">Three possible paths. Discs mark initial transmissions, diamonds mark retries and crosses mark first-attempt losses.</desc>
+                <defs><pattern id="net-grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".65" fill="#56819a" opacity=".46"/></pattern></defs>
+                <rect width="500" height="160" fill="url(#net-grid)"/>
+                <g id="net-routes" fill="none" stroke="#547486" stroke-width="1">
+                  <path d="M50 80Q250 -50 450 80"/><path d="M50 80Q250 80 450 80"/><path d="M50 80Q250 210 450 80"/>
+                </g>
+                <g fill="#0a1925" stroke="#68a6b3" stroke-width="1.2"><circle cx="250" cy="15" r="3"/><circle cx="250" cy="80" r="3"/><circle cx="250" cy="145" r="3"/></g>
+                <g fill="#112935" stroke="#78d7df"><circle cx="50" cy="80" r="13"/><circle cx="450" cy="80" r="13"/></g>
+                <g fill="none" stroke="#a2e5e9" stroke-width="1.4"><path d="M46 76l7 4-7 4Z"/><path d="M445 80h10m-5-4v8"/></g>
+                <g id="net-units"></g>
+              </svg>
+            </div>
+            <div class="net-endpoints"><span>Sender</span><span>Network</span><span>Receiver</span></div>
+            <div class="net-legend"><span><i class="mark-disc"></i>First send</span><span><i class="mark-cross">×</i>Loss</span><span><i class="mark-diamond"></i>Retry</span></div>
+            <div class="net-ledger" id="net-ledger" aria-label="Unit states"></div>
+            <p class="lab-caption" id="net-event">Eight original units are ready to send.</p>
+          </div>
+          <div class="lab-controls">
+            <fieldset><legend>Transport protocol</legend><div class="lab-segment"><label><input type="radio" name="net-protocol" value="TCP" checked><span>TCP</span></label><label><input type="radio" name="net-protocol" value="UDP"><span>UDP</span></label></div></fieldset>
+            <label for="net-loss" class="lab-field-label">First attempts lost <output id="net-loss-value" for="net-loss">2 / 8</output></label>
+            <input id="net-loss" type="range" min="0" max="8" value="2" step="1">
+            <div class="lab-range-ends" aria-hidden="true"><span>None</span><span>All eight</span></div>
+            <div class="lab-action-row"><button type="button" class="lab-primary" id="net-run">Start transfer</button><button type="button" class="lab-reset" id="net-reset">Reset</button></div>
+          </div>
+        </div>
+        <dl class="net-stats" aria-label="Live transfer statistics">
+          <div><dt>Original units</dt><dd id="net-original">8</dd></div>
+          <div><dt>Initially lost</dt><dd id="net-lost">0</dd></div>
+          <div><dt>Retry attempts</dt><dd id="net-retries">0</dd></div>
+          <div><dt>Recovered</dt><dd id="net-recovered">0</dd></div>
+          <div><dt>App delivered</dt><dd id="net-delivered">0</dd></div>
+          <div><dt>Still missing</dt><dd id="net-missing">0</dd></div>
+        </dl>
+        <p class="lab-model-note"><strong>Concept simulation.</strong> This browser model uses a repeatable loss pattern. It makes no socket connections or network measurements and uses no coursework results.</p>
+        <details class="lab-method"><summary>How this model counts delivery</summary><p>TCP offers an ordered byte stream. Here, each numbered unit represents a portion of that stream. Units that arrive beyond a gap wait in a buffer. A missing unit gets one retry, assumed to succeed. Real connections can fail. UDP delivers independent datagrams as they arrive. Applications can add their own recovery. “Still missing” counts observed losses awaiting recovery. The model omits congestion control and real timing.</p></details>
+      </div>
+      <div id="knn-playground" role="tabpanel" aria-labelledby="lab-knn-tab" tabindex="0" class="lab-panel" hidden>
+        <header class="lab-subhead"><h3>How Machines Decide</h3><p>Explore classification through nearest-neighbour voting.</p></header>
+        <div class="lab-workspace">
+          <div class="lab-display knn-display">
+            <div class="lab-chart-top"><span>Sample space</span><span id="knn-count">16 samples</span></div>
+            <svg id="knn-plot" viewBox="-10 -5 117 75" tabindex="0" role="group" aria-labelledby="knn-graphic-title" aria-describedby="knn-instructions">
+              <title id="knn-graphic-title">Two-dimensional sample plot and movable query</title>
+              <defs><pattern id="knn-grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#365166" stroke-width=".22"/></pattern><clipPath id="knn-bounds"><rect x="-2" y="-2" width="104" height="64"/></clipPath></defs>
+              <rect width="100" height="60" fill="url(#knn-grid)" stroke="#385266" stroke-width=".22"/>
+              <g aria-hidden="true" fill="#a9bfcb" font-family="Consolas,monospace" font-size="3.1"><g text-anchor="middle"><text x="0" y="66">0</text><text x="50" y="66">50</text><text x="100" y="66">100</text></g><g text-anchor="end"><text x="-2" y="61">0</text><text x="-2" y="31">30</text><text x="-2" y="1">60</text></g></g>
+              <g clip-path="url(#knn-bounds)"><g id="knn-connections"></g><g id="knn-samples"></g><g id="knn-query"></g></g>
+            </svg>
+            <div class="net-legend"><span><i class="mark-disc"></i>Class A</span><span><i class="mark-diamond"></i>Class B</span><span><i class="mark-query"></i>Query</span></div>
+            <p class="lab-caption" id="knn-instructions">Drag or tap to move the query. With the plot focused, use the arrow keys to move it one unit.</p>
+          </div>
+          <div class="lab-controls">
+            <label for="knn-k" class="lab-field-label">Neighbours (K)</label>
+            <select id="knn-k"><option>1</option><option selected>3</option><option>5</option><option>7</option><option>9</option></select>
+            <label class="lab-field-label" for="knn-mode">Plot action</label>
+            <select id="knn-mode"><option value="query">Move query</option><option value="A">Add class A sample</option><option value="B">Add class B sample</option></select>
+            <div class="knn-coordinates"><label for="knn-x">X <input id="knn-x" type="number" value="47" min="0" max="100" step="1"></label><label for="knn-y">Y <input id="knn-y" type="number" value="32" min="0" max="60" step="1"></label></div>
+            <div class="lab-action-row"><button type="button" class="lab-primary" id="knn-apply">Move query</button><button type="button" class="lab-reset" id="knn-reset">Reset</button></div>
+          </div>
+        </div>
+        <div class="knn-outcome"><div><span class="lab-field-label">Prediction</span><strong id="knn-result">Class A</strong></div><div id="knn-votes">Class A · 2 votes / Class B · 1 vote</div></div>
+        <p class="lab-model-note">Both axes use the same unit scale. Each line joins the query to one of the K closest samples by Euclidean distance.</p>
+        <details class="lab-method"><summary>Inspect neighbour distances</summary><p>Equal distances follow insertion order. For tied votes, the nearest selected sample from a tied class decides.</p><ol id="knn-neighbours"></ol></details>
+        <p class="lab-sr" id="knn-announcement" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="life" class="chapter exhibit life-exhibit" aria-labelledby="life-title">
+  <div class="wrap gallery-wrap">
+    <p class="exhibit-index"><span>06</span> Life</p>
+    <div class="exhibit-heading-row"><h2 class="exhibit-heading" id="life-title">Life beyond<br>the <em>screen.</em></h2><p>A few things that make my universe a little more interesting.</p></div>
+    <div class="life-collage">
+      <article class="life-photo"><img src="./assets/visuals/aperture.svg" loading="lazy" width="560" height="310" alt="An original illustration of the blades inside a camera lens."><div><h3>Photography</h3><p>Finding beauty in the details.</p></div></article>
+      <article class="life-music"><img src="./assets/visuals/wave.svg" loading="lazy" width="500" height="170" alt="An illustrated sound wave."><div><h3>Music</h3><p>Life has its own soundtrack.</p></div></article>
+      <article class="life-mini"><img src="./assets/visuals/gamepad.svg" loading="lazy" width="300" height="160" alt="An abstract game controller."><div><h3>Gaming</h3><p>Delta Force &amp; Honor of Kings.</p></div></article>
+      <article class="life-mini"><img src="./assets/visuals/rally.svg" loading="lazy" width="300" height="160" alt="Line drawing of a badminton racquet and shuttlecock."><div><h3>Sports</h3><p>Table tennis &amp; badminton.</p></div></article>
+    </div>
+  </div>
+</section>
+<section id="notes" class="chapter exhibit notes-exhibit" aria-labelledby="notes-title">
+  <div class="wrap gallery-wrap log-layout">
+    <div><p class="exhibit-index"><span>07</span> Personal log</p><h2 class="exhibit-heading" id="notes-title">Always<br><em>learning.</em></h2></div>
+    <div class="log-entries">
+      <article id="note-networks"><div class="log-pin" aria-hidden="true"></div><h3>Networking &amp; Distributed Computing</h3><p>I’m tracing the journey between a socket call and the program at the other end. Where does the protocol’s responsibility end and the application’s begin?</p></article>
+      <article id="note-data"><div class="log-pin" aria-hidden="true"></div><h3>Machine Learning &amp; Data Science</h3><p>Classification starts with assigning a label. The question that follows is how to judge that decision, particularly when one kind of error matters more than another.</p></article>
+      <article id="note-reliable"><div class="log-pin" aria-hidden="true"></div><h3>Reliable AI &amp; Research</h3><p>I’m interested in how an agent handles conflicting evidence, and what a reader would need to know to judge its reasoning.</p></article>
+    </div>
+  </div>
+</section>
+<section id="connect" class="chapter exhibit connect-exhibit" aria-labelledby="connect-title">
+  <svg class="connect-orbits" viewBox="0 0 640 470" aria-hidden="true"><g transform="rotate(-26 320 235)" fill="none"><ellipse cx="320" cy="235" rx="282" ry="107"/><ellipse cx="320" cy="235" rx="263" ry="101"/><ellipse cx="320" cy="235" rx="226" ry="91" stroke-dasharray="2 8"/><ellipse cx="320" cy="235" rx="175" ry="72"/><circle cx="320" cy="235" r="125" stroke-dasharray="2 9"/><path d="M320 30v410M28 235h582" stroke-dasharray="2 12"/></g><path d="m499 128 2.4 9.2 9.6 2.3 -9.6 2.3 -2.4 9.2 -2.4 -9.2 -9.6 -2.3 9.6 -2.3z" fill="#b9e7db"/><circle cx="114" cy="336" r="3" fill="#88b7ae"/></svg>
+  <div class="wrap gallery-wrap"><p class="exhibit-index"><span>08</span> Connect</p>
+    <h2 class="exhibit-heading" id="connect-title">Stay curious.<br><em>Keep exploring.</em></h2>
+    <a class="github-contact" href="https://github.com/Cenngin">Find me on GitHub</a>
+  </div>
+</section>
+<footer class="exhibit-footer"><div class="wrap"><a class="footer-wordmark" href="#home" aria-label="Cenngin, return home">CENNGIN<span>.</span></a><span>Cenngin’s Universe</span><a class="field-link" href="#home">Back to the universe</a></div></footer>
+</main></body></html>
